@@ -1,0 +1,4 @@
+# usage-hud bundle patch：向组合里挂载用量面板（Host 路由 + client half）。
+- insert:
+    - id: usage-hud
+      name: 'dsh-usage-hud'

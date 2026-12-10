@@ -1,0 +1,36 @@
+{
+  "name": "dsh-usage-hud",
+  "version": "0.1.0",
+  "private": true,
+  "description": "统一用量面板：DeepSeek 账户余额、会话费用预估、轮数与 token 命中统计、峰谷时段与实时单价",
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": {
+      "default": "./lib/index.js"
+    },
+    "./client": {
+      "default": "./lib/client.js"
+    },
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./package.json": "./package.json"
+  },
+  "meta": {
+    "title": "用量面板",
+    "description": "DeepSeek 账户余额、会话费用预估、轮数与 token 命中统计、峰谷时段与实时单价"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web"
+    }
+  },
+  "author": "beliver-ye",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/beliver-ye/dsh-usage-hud.git"
+  },
+  "homepage": "https://github.com/beliver-ye/dsh-usage-hud#readme"
+}
